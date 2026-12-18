@@ -1,0 +1,9 @@
+{
+  "blocked_rooms": [],
+  "max_cleaners": 2,
+  "max_repairers": 1,
+  "pause_cleaning": false,
+  "pause_auto_assign": false,
+  "evacuate": true,
+  "notes": "13:46: The lift now stops at floor 2 and goes no higher. It will be fixed tomorrow. Nobody with a child should have to use the stairs. Move anyone this affects by 16:46, and follow the same rule for everyone"
+}
